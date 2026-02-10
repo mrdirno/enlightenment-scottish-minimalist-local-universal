@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment_scottish_minimalist_local_universal",
+  "title": "The Island of Necessary Things",
+  "tagline": "A philosopher seeks wisdom on a remote Scottish isle, but finds it in the silent, practical life of a woman who wants only to be left alone.",
+  "target_words": 70000,
+  "actual_words": 67651,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Philosophy of Practical Labor",
+    "The Tension Between Observation and Lived Experience",
+    "Silence as a Form of Communication",
+    "Finding the Universal in the Deeply Local"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Condition of the Air",
+      "words": 2800
+    },
+    {
+      "ch": 2,
+      "title": "The Request",
+      "words": 2650
+    },
+    {
+      "ch": 3,
+      "title": "The Rhythm of the Pots",
+      "words": 2750
+    },
+    {
+      "ch": 4,
+      "title": "The First Interview",
+      "words": 2900
+    },
+    {
+      "ch": 5,
+      "title": "The Peat Cut",
+      "words": 3100
+    },
+    {
+      "ch": 6,
+      "title": "A Postcard from Ullapool",
+      "words": 2400
+    },
+    {
+      "ch": 7,
+      "title": "The Storm That Wasn't",
+      "words": 3200
+    },
+    {
+      "ch": 8,
+      "title": "Questions Without Answers",
+      "words": 2850
+    },
+    {
+      "ch": 9,
+      "title": "The Lambing",
+      "words": 3500
+    },
+    {
+      "ch": 10,
+      "title": "The Empty Chair by the Fire",
+      "words": 2700
+    },
+    {
+      "ch": 11,
+      "title": "The Broken Buoy",
+      "words": 2950
+    },
+    {
+      "ch": 12,
+      "title": "A Theory of Rope",
+      "words": 2600
+    },
+    {
+      "ch": 13,
+      "title": "The Ferry's Return",
+      "words": 3100
+    },
+    {
+      "ch": 14,
+      "title": "What the Notebook Missed",
+      "words": 2750
+    },
+    {
+      "ch": 15,
+      "title": "The Silence After the Psalm",
+      "words": 2400
+    },
+    {
+      "ch": 16,
+      "title": "A Crack in the Observation",
+      "words": 3000
+    },
+    {
+      "ch": 17,
+      "title": "Mending More Than Pots",
+      "words": 3300
+    },
+    {
+      "ch": 18,
+      "title": "The Quality of Light Before Rain",
+      "words": 2850
+    },
+    {
+      "ch": 19,
+      "title": "The Unwritten Chapter",
+      "words": 2600
+    },
+    {
+      "ch": 20,
+      "title": "Departures",
+      "words": 2900
+    },
+    {
+      "ch": 21,
+      "title": "The Gift Left Behind",
+      "words": 2200
+    },
+    {
+      "ch": 22,
+      "title": "Spring Tides",
+      "words": 3100
+    },
+    {
+      "ch": 23,
+      "title": "The New Rope Holds",
+      "words": 2750
+    },
+    {
+      "ch": 24,
+      "title": "The World in a Frame",
+      "words": 2500
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a chapter from Alistair's notebook: his clinical, intellectual observations of Eilidh's life that completely miss the point.",
+      "Write a short story about Donnie at the shop, detailing the island's true news and philosophy as gleaned from decades behind the counter.",
+      "Create a series of postcards from Eilidh's father, 'D.', chronicling his travels and his sparse, factual communications.",
+      "Write a monologue from Eilidh's mother, from the perspective of the watercolour painting on the wall, observing the life she left behind."
+    ],
+    "technical": [
+      "Build a 'Tide and Task' generator that creates a week's worth of minimal, necessary chores for a solitary coastal life, based on weather and lunar data.",
+      "Design a 'Silence Map' of the island, annotating locations not by feature, but by the quality of their quiet (e.g., 'the patient sigh of the sea,' 'the cry of a gull')."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Nan Shepherd (for the immersive, non-transcendental connection to landscape)",
+      "Robinson Crusoe (for the archetype of practical self-reliance as a primary reality)",
+      "David Hume (for the Scottish Enlightenment's empirical skepticism and focus on human nature)",
+      "Annie Dillard (for the lens of acute, local observation that opens onto universal wonder)"
+    ]
+  },
+  "cover_prompt": "A solitary woman in worn work clothes mends a fishing net with weathered, capable hands, her focus absolute and her expression one of serene, self-contained purpose, [on the stark, beautiful shore of a remote Scottish island with a simple stone croft behind her and the vast, moody sea stretching to the horizon], in the atmospheric style of Andrew Wyeth's stark realism and the muted, textured intimacy of Winslow Homer's seascapes, [book cover framing, centered composition with the woman as the powerful focal point, low-angle shot looking slightly up at her against the sky, dramatic and grounded], [soft, diffuse daylight under a overcast sky with a subtle, directional glow, color palette of mineral grays, weathered wool blues, muted greens of lichen, and the warm, earthy brown of the net, with a single accent of rust or deep heather], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
